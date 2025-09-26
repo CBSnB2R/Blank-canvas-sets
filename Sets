@@ -1,0 +1,108 @@
+they'd look like this
+```
+    "pokemon": {
+        "level": ##,
+        "sets": [
+            {
+                "role": "Role",
+                "movepool": ["Move 1", "Move 2", "Move 3", "Move 4"],
+                "abilities": ["Ability"],
+                "teraTypes": ["Type"]
+            }
+        ]
+    },
+```
+- You can put up to 6 moves (i think) 
+- Tera Type doesn't really matter since Tera's banned but you still need it
+- You can put more than 1 ability
+- You can put up to 3 sets for the same Pokemon (when you do that, put a comma after the last curly brace for any set that isn't the last one)
+- If any Pokemon need a specific item then let me know, since items are handled in a different file
+- The possible roles, which effects team construction and items, are: `Bulky Support, Bulky Setup, Wallbreaker, Fast Support, Fast Setup, Fast Bulky Setup, AV Pivot (guarantees Assault Vest), Fast Attacker, Bulky Attacker`
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+"Snabterra": {
+        "level": 100,
+        "sets": [
+            {
+                "role": "Wallbreaker",
+                "movepool": ["First Impression", "Precipice Blades", "Flare Blitz", "U-turn"],
+                "abilities": ["Compound Eyes"],
+                "teraTypes": ["Fire"]
+            },
+            {
+                "role": "Bulky Setup",
+                "movepool": ["Precipice Blades", "Diamond Storm", "Waterfall", "Bulk Up"],
+                "abilities": ["Compound Eyes"],
+                "teraTypes": ["Water"]
+            },
+            {
+                "role": "Bulky Attacker",
+                "movepool": ["Precipice Blades", "Diamond Storm", "Knock Off", "Flare Blitz", "U-Turn"],
+                "abilities": ["Compound Eyes"],
+                "teraTypes": ["Fire, Dark, Rock"]
+            }
+        ]
+    },
+"Vipult": {
+        "level": 100,
+        "sets": [
+            {
+                "role": "AV Pivot",
+                "movepool": ["Knock Off", "Sludge Bomb", "Mortal Spin", "U-turn"],
+                "abilities": ["Compound Eyes"],
+                "teraTypes": ["Fire"]
+            },
+            {
+                "role": "Bulky Support",
+                "movepool": ["Knock Off", "Comeuppance", "Jaw Lock", "Sludge Bomb", "Mortal Spin", "U-turn"],
+                "abilities": ["Compound Eyes"],
+                "teraTypes": ["Water"]
+            }
+        ]
+    },
+"Pinaturbo": {
+        "level": 100,
+        "sets": [
+            {
+                "role": "Wallbreaker",
+                "movepool": ["Flamethrower", "Earth Power", "Dazzling Gleam", "Parting Shot"],
+                "abilities": ["Regenerator"],
+                "teraTypes": ["Fire"]
+            },
+            {
+                "role": "Fast Support",
+                "movepool": ["Flamethrower", "Earth Power", "Court Change", "Parting Shot", "Taunt", "Will-o Wisp"]],
+                "abilities": ["Regenerator"],
+                "teraTypes": ["Fire"]
+            },
+            {
+                "role": "AV Pivot",
+                "movepool": ["Flamethrower", "Fire Spin", "Earth Power", "Dazzling Gleam"],
+                "abilities": ["Regenerator"],
+                "teraTypes": ["Fire"]
+            }
+        ]
+    },
+"Florustitia": {
+        "level": 100,
+        "sets": [
+            {
+                "role": "Fast Setup",
+                "movepool": ["Sacred Sword", "Leaf Blade", "Poison Jab", "Dragon Dance"],
+                "abilities": ["Sharpness"],
+                "teraTypes": ["Grass"]
+            }
+        ]
+    },
+"Versalyre": {
+        "level": 100,
+        "sets": [
+            {
+                "role": "Fast Attacker",
+                "movepool": ["Brave Bird", "Drill Run", "Fire Lash", "Liquidation", "Mountain Gale", "Spirit Break", "Stone Edge"],
+                "abilities": ["Protean"],
+                "teraTypes": ["Flying"]
+            }
+        ]
+    }
+    
